@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+streamlit>=1.37  # st.fragment(run_every=...) drives the live auto-scan banner
+pandas>=2.0
+numpy>=1.26
+openai>=1.30
+python-dotenv>=1.0
+reportlab>=4.0
+requests>=2.31
+
+# --- Market data ---
+# Primary HKEX quote source (your existing wechat-market client)
+wmshare==1.10.0
+# Optional fallback quote source if wmshare is unavailable / rate-limited
+yfinance>=0.2.40
+
+# NOTE: the old requirements.txt also pinned torch / transformers / langchain /
+# langgraph. None of them are used by this app (Apex Core talks to DeepSeek via
+# the `openai` SDK directly), so they were removed to keep installs light.

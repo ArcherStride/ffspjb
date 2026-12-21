@@ -1,0 +1,30 @@
+{
+  "universe": [
+    {"ticker": "00700.HK", "company": "Tencent", "sector": "Tech"},
+    {"ticker": "09988.HK", "company": "Alibaba", "sector": "Tech"},
+    {"ticker": "03690.HK", "company": "Meituan", "sector": "Consumer Tech"},
+    {"ticker": "01810.HK", "company": "Xiaomi", "sector": "Tech"},
+    {"ticker": "09999.HK", "company": "NetEase", "sector": "Tech"},
+    {"ticker": "09888.HK", "company": "Baidu", "sector": "Tech"},
+    {"ticker": "01024.HK", "company": "Kuaishou", "sector": "Consumer Tech"},
+    {"ticker": "09618.HK", "company": "JD.com", "sector": "Consumer Tech"},
+    {"ticker": "00981.HK", "company": "SMIC", "sector": "Semis"},
+    {"ticker": "01347.HK", "company": "Hua Hong Semiconductor", "sector": "Semis"},
+    {"ticker": "00285.HK", "company": "BYD Electronic", "sector": "Semis"},
+    {"ticker": "01211.HK", "company": "BYD", "sector": "EV"},
+    {"ticker": "02015.HK", "company": "Li Auto", "sector": "EV"},
+    {"ticker": "09866.HK", "company": "NIO", "sector": "EV"},
+    {"ticker": "02259.HK", "company": "Zijin Gold Intl", "sector": "Materials"},
+    {"ticker": "01818.HK", "company": "Glory Sun", "sector": "Materials"},
+    {"ticker": "00388.HK", "company": "HKEX", "sector": "Financials"},
+    {"ticker": "00005.HK", "company": "HSBC", "sector": "Financials"},
+    {"ticker": "01299.HK", "company": "AIA", "sector": "Financials"},
+    {"ticker": "02318.HK", "company": "Ping An", "sector": "Financials"},
+    {"ticker": "00939.HK", "company": "CCB", "sector": "Financials"},
+    {"ticker": "01398.HK", "company": "ICBC", "sector": "Financials"},
+    {"ticker": "00941.HK", "company": "China Mobile", "sector": "Telecom"},
+    {"ticker": "00883.HK", "company": "CNOOC", "sector": "Energy"},
+    {"ticker": "01088.HK", "company": "China Oil Hkg", "sector": "Energy"},
+    {"ticker": "06690.HK", "company": "Haier Smart Home", "sector": "Consumer"}
+  ]
+}
